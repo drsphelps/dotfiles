@@ -1,0 +1,4 @@
+# Starship prompt configuration
+# https://starship.rs/config/
+
+"$schema" = "https://starship.rs/schemas/starship.json"
